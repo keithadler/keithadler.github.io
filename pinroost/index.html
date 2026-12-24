@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinroost for Mac</title>
+<meta name="description" content="A searchable shelf in your Mac's menu bar for the apps, files, links and Apple Shortcuts you use most. Try it free for seven days, then buy it once.">
+<meta property="og:title" content="Pinroost for Mac">
+<meta property="og:description" content="Your apps, files, links and shortcuts, a few letters away.">
+<meta property="og:image" content="https://keithadler.github.io/pinroost/images/icon.png">
+<link rel="icon" href="images/icon.png">
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1f; --muted:#5f6368; --bg:#fff; --card:#eef5f2; --line:#dfe7e3; --green:#0f5a47; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#f5f5f7; --muted:#a9b3af; --bg:#111513; --card:#18211d; --line:#2b3631; --green:#7fd0b4; } }
+  * { box-sizing:border-box; min-width:0; }
+  body { margin:0; font:17px/1.55 -apple-system,"SF Pro Text",Helvetica,Arial,sans-serif; color:var(--fg); background:var(--bg); }
+  img { max-width:100%; height:auto; display:block; }
+  a { color:inherit; }
+  a:focus-visible { outline:3px solid #f2c879; outline-offset:3px; border-radius:4px; }
+  .band { padding:clamp(48px,7vw,96px) max(5vw,20px); }
+  .in { max-width:1080px; margin:0 auto; }
+  h1 { font-size:clamp(38px,5.4vw,60px); line-height:1.05; letter-spacing:-0.025em; margin:0 0 18px; text-wrap:balance; }
+  h2 { font-size:clamp(28px,3.4vw,38px); line-height:1.12; letter-spacing:-0.02em; margin:0 0 14px; text-wrap:balance; }
+  h3 { font-size:19px; line-height:1.3; margin:0 0 6px; }
+  p { margin:0 0 14px; max-width:60ch; }
+  kbd { font:600 .88em/1 -apple-system,"SF Pro Text",Helvetica,Arial,sans-serif; padding:.22em .5em; border-radius:6px; border:1px solid currentColor; white-space:nowrap; }
+  .hero { color:#fff; background:linear-gradient(150deg,#0b3a2f,#14614d 60%,#1f7a61); overflow:hidden; }
+  .hero .in, .row { display:grid; grid-template-columns:1fr 1fr; gap:clamp(32px,6vw,80px); align-items:center; }
+  .name { display:flex; align-items:center; gap:12px; font-size:21px; font-weight:650; margin:0 0 26px; }
+  .name img { width:48px; height:48px; }
+  .hero .lead { font-size:clamp(18px,1.8vw,21px); color:#d9ebe4; }
+  .soon { display:inline-block; margin:14px 0 14px; padding:12px 20px; border-radius:12px; background:#f7d99a; color:#143d32; font-weight:650; }
+  .terms { font-size:15px; color:#c5ddd4; margin:0; }
+  .shot { width:min(100%,444px); margin-inline:auto; filter:drop-shadow(0 22px 34px rgba(4,28,22,.32)); }
+  .row + .row { margin-top:clamp(64px,9vw,120px); }
+  .row.flip .shot { order:-1; }
+  .stage { background:var(--card); border-radius:28px; padding:clamp(20px,4vw,44px); }
+  .row.flip .stage { order:-1; }
+  .stage .shot { filter:drop-shadow(0 12px 20px rgba(4,28,22,.18)); }
+  .more { background:var(--card); }
+  .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:36px 44px; margin-top:34px; }
+  .grid p { color:var(--muted); margin:0; font-size:16px; }
+  .own { background:#0b3a2f; color:#fff; } .own p { color:#d3e6de; }
+  .own .in { display:grid; grid-template-columns:1fr 1fr; gap:clamp(36px,6vw,80px); }
+  .price { font-size:clamp(44px,6vw,64px); font-weight:700; letter-spacing:-0.03em; line-height:1; margin:0 0 14px; color:#f7d99a !important; }
+  footer { font-size:15px; color:var(--muted); padding:32px max(5vw,20px) 48px; }
+  footer a { display:inline-block; padding:10px 0; margin-right:22px; }
+  @media (max-width:760px) {
+    .hero .in, .row, .own .in { grid-template-columns:minmax(0,1fr); }
+    .grid { grid-template-columns:minmax(0,1fr); gap:26px; }
+    .row.flip .stage { order:0; }
+  }
+</style></head><body>
+<header class="band hero"><div class="in">
+  <div>
+    <p class="name"><img src="images/icon.png" alt="" width="48" height="48">Pinroost</p>
+    <h1>Stop hunting for the things you open every day</h1>
+    <p class="lead">Pinroost is a small shelf in your Mac's menu bar. Pin your apps, files, links and Apple Shortcuts, then open any of them with a few letters.</p>
+    <p class="soon">Coming to the Mac App Store</p>
+    <p class="terms">Try it free for seven days. Keep it for US $4.99, once. For macOS 14 or later.</p>
+  </div>
+  <img class="shot" src="images/shelf.webp" width="888" height="1084" alt="The Pinroost shelf with a design folder, a brief, a team dashboard link, a Focus shortcut and the Notes app.">
+</div></header>
+
+<main>
+<section class="band"><div class="in">
+  <div class="row">
+    <div>
+      <h2>Open it before you'd have found it</h2>
+      <p>Press <kbd>Control</kbd> <kbd>Command</kbd> <kbd>P</kbd> in any app, type a few letters and press Return. Your hands stay on the keyboard and your train of thought stays where it was.</p>
+      <p>Search looks at names, folders and websites, and you can type several words in any order. If those keys are taken, pick your own.</p>
+    </div>
+    <div class="stage"><img class="shot" loading="lazy" src="images/search-down.webp" width="888" height="1084" alt="Typing harbor lists five matching pins, with one selected by the arrow keys."></div>
+  </div>
+  <div class="row flip">
+    <div>
+      <h2>Every app is there, even the ones you never pinned</h2>
+      <p>Search also finds the apps in your Mac's Applications folders, so you don't have to set anything up first. Press Return to open one, or Pin to keep it on the shelf.</p>
+    </div>
+    <div class="stage"><img class="shot" loading="lazy" src="images/apps.webp" width="888" height="1084" alt="Typing calculator on an empty shelf finds the Calculator app, with a Pin button beside it."></div>
+  </div>
+  <div class="row">
+    <div>
+      <h2>Keep a whole project in one place</h2>
+      <p>A project's folder, brief, dashboard and Focus shortcut usually live in four different places. Drag them onto the shelf and they sit side by side.</p>
+      <p>Drag pins into the order you like. Star the ones that matter most and they stay at the top.</p>
+    </div>
+    <div class="stage"><img class="shot" loading="lazy" src="images/reorder.webp" width="888" height="1084" alt="A pin being dragged to a new place on the shelf."></div>
+  </div>
+  <div class="row flip">
+    <div>
+      <h2>Pick up where you left off</h2>
+      <p>Recent lists what you opened from Pinroost, newest first. After lunch or a long weekend, yesterday's work is one click away. Clear the list whenever you like.</p>
+    </div>
+    <div class="stage"><img class="shot" loading="lazy" src="images/recent.webp" width="888" height="1084" alt="The Recent filter showing the last four pins opened."></div>
+  </div>
+</div></section>
+
+<section class="band more"><div class="in">
+  <h2>Small things that save time</h2>
+  <div class="grid">
+    <div><h3>Favorites on number keys</h3><p>On longer shelves, For You puts three likely pins on Command-1, 2 and 3, so you don't have to scroll.</p></div>
+    <div><h3>Suggestions to start with</h3><p>A new shelf suggests apps you have open. One click opens or pins them, so it's useful in the first minute.</p></div>
+    <div><h3>Runs your Apple Shortcuts</h3><p>Pin a shortcut by name and start a Focus or a routine from the same place as your files.</p></div>
+    <div><h3>Finds related pins</h3><p>Can't remember the name? On Macs with Apple Intelligence, Pinroost can suggest the closest pin. It works on your Mac.</p></div>
+    <div><h3>Out of the way</h3><p>It lives in the menu bar, not the Dock, and closes when you click somewhere else.</p></div>
+    <div><h3>Safe to tidy</h3><p>Removing a pin never deletes the file, and you can undo it.</p></div>
+  </div>
+</div></section>
+
+<section class="band own"><div class="in">
+  <div>
+    <h2>Your shelf is your business</h2>
+    <p>Pinroost has no account, no ads and no analytics, and makes no network connection of its own. Your pins stay on your Mac.</p>
+    <p>It can open only the files and folders you choose or drop, and that access is read-only.</p>
+    <p><a href="privacy.html">Read the privacy policy</a></p>
+  </div>
+  <div>
+    <h2>Pay once, keep it</h2>
+    <p class="price">$4.99</p>
+    <p>Try everything free for seven days. The trial never charges you. When it ends your pins stay saved, and one purchase opens the shelf for good. No subscription.</p>
+    <p>US price. Other countries may differ.</p>
+  </div>
+</div></section>
+</main>
+<footer><div class="in"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="../">More from the same maker</a><br>Pinroost is made by Keith Adler. The pictures show sample pins.</div></footer>
+</body></html>
