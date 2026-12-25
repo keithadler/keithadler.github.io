@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocketProof: Support</title>
+<meta name="description" content="Help and contact for DocketProof, the California appellate PDF checker for Mac.">
+<style>
+  :root { color-scheme: light dark; --fg:#132a35; --muted:#5d6b70; --bg:#fff; --line:#dfe6e4; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6eded; --muted:#9fadaf; --bg:#141a1b; --line:#333d3e; } }
+  body { margin:0; font:17px/1.55 -apple-system,"SF Pro Text",Helvetica,Arial,sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width:760px; margin:0 auto; padding:56px 24px 96px; }
+  h1 { font:600 40px/1.1 ui-serif,"New York",Georgia,serif; margin:0 0 10px; } .lead { font-size:20px; color:var(--muted); margin:0 0 36px; }
+  h2 { font-size:22px; margin:34px 0 8px; padding-top:22px; border-top:1px solid var(--line); }
+  a { color:inherit; }
+  .foot { margin-top:40px; color:var(--muted); font-size:15px; border-top:1px solid var(--line); padding-top:18px; }
+  .lang { font-size:15px; margin:0 0 28px; color:var(--muted); }
+  figure { margin:20px 0 28px; } figure img { display:block; width:100%; height:auto; border-radius:12px; box-shadow:0 0 0 1px var(--line),0 8px 28px rgba(0,0,0,.14); }
+  figcaption { margin-top:10px; font-size:15px; color:var(--muted); }
+  .small { max-width:460px; } .row { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:0 20px; } .row img { border-radius:4px; }
+</style></head><body><main>
+<h1>DocketProof: Support</h1>
+<p class="lead">Checks, redacts and assembles California appellate PDFs on your Mac.</p>
+<p class="lang"><b>English</b> · <a href="support.es.html" lang="es" hreflang="es">Español</a> · <a href="support.fr.html" lang="fr" hreflang="fr">Français</a> · <a href="support.zh-Hans.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></p>
+<h2>Contact</h2>
+<p>Email <a href="mailto:keith.adler@icloud.com">keith.adler@icloud.com</a> with questions, problems and requests. Say which version of macOS you have and what you did just before the problem. <b>Please don’t send client documents.</b> The sample appendix in the app, or a description of the page, is enough.</p>
+
+<h2>First run</h2>
+<p>Choose <b>Try a sample appendix</b> or <b>Try redaction</b> to look around with made-up documents. To use your own, choose <b>Check PDFs…</b>, <b>Redact PDFs…</b> or <b>Build an appendix…</b>, or drop PDFs on the window. DocketProof offers a free 7-day trial the first time.</p>
+<figure><img src="images/en/home.webp" width="2000" height="1319" alt="The first window. Drop PDFs here, or try the samples." loading="lazy"><figcaption>The first window. Drop PDFs here, or try the samples.</figcaption></figure>
+<p><b>How do I change the language?</b> Use the language menu at the top of the window. DocketProof’s own text changes at once. The Mac’s own menus and file windows follow the next time you open the app. Covers and indexes stay in English because they go to the court.</p>
+
+<h2>Checking</h2>
+<p><b>Which rules does it check?</b> Selected format requirements in California Rules of Court 8.74, 8.124, 8.144 and 8.204. Choose What DocketProof checks in the Help menu for the full list, including what it does not check.</p>
+<figure class="small"><img src="images/en/rules.webp" width="1240" height="1624" alt="The full list, in the Help menu." loading="lazy"><figcaption>The full list, in the Help menu.</figcaption></figure>
+<p><b>A finding looks wrong.</b> Fonts, spacing, headings and word counts are measured from the PDF and are estimates. Make sure Checked as shows the right kind of document, because that decides which checks run. If it is still wrong, please tell me.</p>
+<figure><img src="images/en/check.webp" width="2000" height="1319" alt="Each finding shows the page and the rule." loading="lazy"><figcaption>Each finding shows the page and the rule.</figcaption></figure>
+<p><b>Will the court accept my filing if there are no findings?</b> DocketProof can’t promise that. It checks format, not content, and courts can have their own requirements. Read the rules and review the file before you send it.</p>
+<p><b>Does it change my original?</b> No. It saves a new copy and never writes over an existing file.</p>
+
+<h2>Redacting</h2>
+<p><b>Can the black boxes be removed?</b> No. Each page of a redacted copy is a new picture in which the covered area is solid black, and the original text is left out. In Searchable Redaction, text is then read again from the blacked-out pages.</p>
+<div class="row">
+<figure><img src="images/en/before.webp" width="1224" height="1060" alt="Before" loading="lazy"><figcaption>Before</figcaption></figure>
+<figure><img src="images/en/after.webp" width="1224" height="1060" alt="After: the redacted copy" loading="lazy"><figcaption>After: the redacted copy</figcaption></figure>
+</div>
+<p><b>Did it find everything?</b> Not necessarily. Suggestions can miss handwriting, small type, unusual formats and names. Check every page yourself before you share a copy.</p>
+<figure><img src="images/en/redact.webp" width="2000" height="1319" alt="Preview the blackouts on every page before you export." loading="lazy"><figcaption>Preview the blackouts on every page before you export.</figcaption></figure>
+<p><b>The search or export is slow.</b> Every page is read and checked on your Mac. In testing, 742 pages took about four minutes to search. Exporting redacted copies takes longer. The first scan can also wait a minute or more while macOS prepares text recognition. A note in the app tells you when that is happening.</p>
+<figure class="small"><img src="images/en/scan.webp" width="682" height="520" alt="The note you may see during the first scan." loading="lazy"><figcaption>The note you may see during the first scan.</figcaption></figure>
+
+<h2>Building an appendix</h2>
+<p><b>How do I build one?</b> Choose <b>Build an appendix…</b> and add your PDFs. DocketProof puts them in date order, and you can change the order, titles and dates. Fill in the cover details, then choose <b>Build appendix…</b></p>
+<figure><img src="images/en/appendix.webp" width="2000" height="1319" alt="Documents on the left, cover details on the right." loading="lazy"><figcaption>Documents on the left, cover details on the right.</figcaption></figure>
+<p><b>What do I get?</b> Volumes of 300 pages or fewer, each with a cover, page numbers and bookmarks, and chronological and alphabetical indexes. Documents are copied as they are, so look for private details before you file.</p>
+<figure><img src="images/en/volumes.webp" width="2000" height="1319" alt="Every finished volume is reopened and checked." loading="lazy"><figcaption>Every finished volume is reopened and checked.</figcaption></figure>
+<div class="row">
+<figure><img src="images/en/cover.webp" width="1224" height="1584" alt="Cover" loading="lazy"><figcaption>Cover</figcaption></figure>
+<figure><img src="images/en/index.webp" width="1224" height="1584" alt="Index" loading="lazy"><figcaption>Index</figcaption></figure>
+<figure><img src="images/en/numbered.webp" width="1224" height="1584" alt="Numbered page" loading="lazy"><figcaption>Numbered page</figcaption></figure>
+</div>
+
+<h2>Saved cases</h2>
+<p><b>How do I open a saved case?</b> Double-click it in Finder, or choose <b>Open encrypted case…</b> in DocketProof. Then enter its passphrase, or use Touch ID if you turned it on for that case.</p>
+<figure class="small"><img src="images/en/unlock.webp" width="980" height="368" alt="Opening a saved case." loading="lazy"><figcaption>Opening a saved case.</figcaption></figure>
+<p><b>I forgot the passphrase for a saved case.</b> It can’t be recovered. Nobody else has a copy, including me. Your original PDFs are separate files and are not affected.</p>
+<figure class="small"><img src="images/en/save.webp" width="980" height="518" alt="Saving a case. Keep the passphrase somewhere safe." loading="lazy"><figcaption>Saving a case. Keep the passphrase somewhere safe.</figcaption></figure>
+<p><b>Is a saved case safe to send?</b> A saved case contains the unredacted PDFs. Send only the redacted copies you have reviewed.</p>
+
+<h2>Trial and purchase</h2>
+<p><b>What happens after the trial?</b> The trial lasts seven days and never charges you. After that, a one-time purchase lets you keep working with your own PDFs. The samples and your saved cases still open, but exporting from a saved case or adding PDFs to it needs the purchase. There is no subscription.</p>
+<p><b>I bought DocketProof on another Mac.</b> Sign in to the App Store with the same Apple Account, then choose Unlock DocketProof… in the app menu and click Restore purchases.</p>
+<p><b>Can I get a refund?</b> Apple handles refunds. Ask at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+<h2>What you need</h2>
+<p>A Mac with Apple silicon or an Intel processor running macOS 14 or later. PDFs can be up to 250 MB each. Password-protected PDFs need to be unlocked first.</p>
+<p class="foot">DocketProof is made by Keith Adler. It is independent and is not connected with or endorsed by the courts. <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></p>
+</main></body></html>
