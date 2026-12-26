@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Small apps for Mac and Windows</title>
-<meta name="description" content="One small Mac app and four for Windows. Free, each does one thing and says exactly what it touches.">
+<title>One small Mac app</title>
+<meta name="description" content="Chordmap for Mac. Free, does one thing and says exactly what it touches.">
 <style>
   :root { color-scheme: light dark; --fg:#1d1d1f; --muted:#6e6e73; --bg:#fff; --card:#f5f5f7; --line:#e5e5ea; }
   @media (prefers-color-scheme: dark) { :root { --fg:#f5f5f7; --muted:#a1a1a6; --bg:#141416; --card:#232326; --line:#3a3a3c; } }
@@ -14,14 +14,8 @@
   .app a.dl { display:inline-block; background:var(--fg); color:var(--bg); padding:8px 14px; border-radius:8px; text-decoration:none; font-weight:600; font-size:15px; margin-right:12px; }
   .app a.src { color:var(--muted); font-size:15px; }
   .foot { margin-top:40px; color:var(--muted); font-size:15px; border-top:1px solid var(--line); padding-top:18px; }
-  .tabs { display:inline-flex; background:var(--card); border-radius:10px; padding:4px; margin:0 0 28px; }
-  .tabs a { padding:8px 18px; border-radius:8px; text-decoration:none; color:var(--muted); font-weight:600; font-size:15px; }
-  .tabs a[aria-selected="true"] { background:var(--bg); color:var(--fg); box-shadow:0 1px 3px rgba(0,0,0,.12); }
-  .panel[hidden] { display:none; }
   .soon { display:inline-block; color:var(--muted); font-size:15px; margin-right:12px; }
 </style></head><body><main>
-<nav class="tabs" role="tablist"><a href="#mac" role="tab" aria-selected="true" data-tab="mac">Mac</a><a href="#windows" role="tab" aria-selected="false" data-tab="windows">Windows</a></nav>
-<div class="panel" id="mac" role="tabpanel">
 <h1>One small Mac app.</h1>
 <p class="lead">It does one thing, says exactly what it touches, and never phones home. Free, no accounts. Built by Keith Adler.</p>
 
@@ -32,49 +26,4 @@
 <a class="dl" href="https://github.com/keithadler/chordmap/releases/tag/mac-v1.0.1">Download</a><a class="src" href="https://github.com/keithadler/chordmap/tree/main/mac">Source</a></div></div>
 
 <p class="foot">It is ad-hoc signed, so the first open is a right-click and Open. It checks GitHub once a day for a new version and can be told not to. Nothing else leaves the Mac.</p>
-</div>
-<div class="panel" id="windows" role="tabpanel" hidden>
-<h1>Four small Windows apps.</h1>
-<p class="lead">Same shape as the Mac one: one thing, plain English about what it touches, never phones home. Free, MIT licensed, no accounts.</p>
-
-<div class="app"><img src="icons/plainwin.png" alt=""><div>
-<h2>Plain for Windows</h2>
-<p>A bare-bones editor for the Word, Excel and PowerPoint files other people send you. Change the words, the numbers and the formulas; sort, filter and de-duplicate rows; add, rename and reorder sheets and slides; colour, align and box in cells; ask any cell what it reads and what reads it; see the headers, footers and speaker notes nobody looks at, and every link with where it really goes; compare two versions and see what changed; find which files in a folder mention something; see what a file would carry with it before you send it. One exe, no ribbon, no account, no assistant.</p>
-<p class="promise">It never damages what it cannot show you. Charts, macros, pivot tables and headers are written back as the exact bytes it found. Open a file, save it without changing anything, and you get the same file back byte for byte, which is a claim its own tests check on every build.</p>
-<a class="dl" href="https://github.com/keithadler/plainwin/releases/latest">Download</a><a class="src" href="https://github.com/keithadler/plainwin">Source</a></div></div>
-
-<div class="app"><img src="icons/staywin.png" alt=""><div>
-<h2>Stay for Windows 10</h2>
-<p>Windows 10 stopped being supported in October 2025 and your PC will not tell you where that leaves it. This does: whether Windows here is still being patched and until when, whether the updates you are entitled to are actually arriving, what is still getting fixed anyway (Edge, Defender, Office, your browser), whether this PC can take Windows 11 and exactly which check fails. Then what is making it slow, measured from Windows&apos; own log rather than guessed, the advertising and telemetry still switched on, and the bundled apps nobody asked for.</p>
-<p class="promise">Every change is written to a receipt first, with the value it had before, and one button puts it back. It shows its working, and when two things about your PC disagree it says so instead of guessing. It cannot patch Windows, and says so.</p>
-<a class="dl" href="https://github.com/keithadler/staywin/releases/latest">Download</a><a class="src" href="https://github.com/keithadler/staywin">Source</a></div></div>
-
-<div class="app"><img src="icons/quietwin.png" alt=""><div>
-<h2>Quiet for Windows</h2>
-<p>Every piece of bundled junk, advertising surface, AI hook and telemetry switch on your PC on one screen, in plain English, each with what it costs you to turn it off. Solitaire, Clipchamp and the Bing apps ticked for you; Copilot, Recall and Click to Do named; the Settings home page, the lock screen offers, Bing in the search box. One tick reaches every account on the PC.</p>
-<p class="promise">It never changes anything without a receipt that undoes it. It never connects to anything. A removed app is the one thing it cannot put back, and it says so.</p>
-<a class="dl" href="https://github.com/keithadler/quietwin/releases/latest">Download</a><a class="src" href="https://github.com/keithadler/quietwin">Source</a></div></div>
-
-<div class="app"><img src="icons/stashwin.png" alt=""><div>
-<h2>Stash for Windows</h2>
-<p>Encrypted backup of the folders that matter, into the storage you already have: the OneDrive that comes with 365, the Google Drive that comes with Gmail, Dropbox, iCloud, a disk, a NAS. Several at once, on a schedule. Same format and same card as Stash for Mac.</p>
-<p class="promise">The provider only ever sees ciphertext. Your key is 24 words on a card. No password, no recovery, no server.</p>
-<a class="dl" href="https://github.com/keithadler/stashwin/releases/latest">Download</a><a class="src" href="https://github.com/keithadler/stashwin">Source</a></div></div>
-
-<p class="foot">Windows 10 and 11, ARM64 and x64. One exe, no installer, no runtime to install. It is signed by its author, so the first open is SmartScreen's More info, then Run anyway. Nothing leaves the PC.</p>
-</div>
-<script>
-(function () {
-  var tabs = document.querySelectorAll('.tabs a'), panels = { mac: document.getElementById('mac'), windows: document.getElementById('windows') };
-  function show(name) {
-    if (!panels[name]) name = 'mac';
-    for (var k in panels) panels[k].hidden = (k !== name);
-    tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.tab === name ? 'true' : 'false'); });
-    document.title = name === 'windows' ? 'Four small Windows apps, and one for the Mac' : 'One small Mac app, and four for Windows';
-  }
-  tabs.forEach(function (t) { t.addEventListener('click', function (e) { e.preventDefault(); history.replaceState(null, '', '#' + t.dataset.tab); show(t.dataset.tab); }); });
-  window.addEventListener('hashchange', function () { show(location.hash.replace('#', '')); });
-  show(location.hash.replace('#', ''));
-})();
-</script>
 </main></body></html>

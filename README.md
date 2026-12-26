@@ -1,3 +1,3 @@
-# Small apps for Mac and Windows
+# Small apps for Mac
 
-https://keithadler.github.io — Chordmap for Mac, and Plain, Stay, Quiet and Stash for Windows. Free, each does one thing and says exactly what it touches.
+https://keithadler.github.io — Chordmap for Mac. Free, does one thing and says exactly what it touches.
